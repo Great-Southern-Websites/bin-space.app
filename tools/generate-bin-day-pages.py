@@ -41,7 +41,10 @@ TRANCHE = 50
 
 # Councils to publish regardless of size. Frankston is where the marketplace
 # density is being built, so it needs a page whatever its population rank.
-ALWAYS = [("Frankston", "VIC")]
+# Moora is the first council partner (2 Dec 2026 meeting) and is far too small
+# to make the tranche. ALWAYS only lifts the size cut: a PARTIAL council is
+# still skipped, so Moora's page appears once the town itself is answered.
+ALWAYS = [("Frankston", "VIC"), ("Moora", "WA")]
 
 # A transcribed calendar closer than this to running out is left unpublished.
 # Pointing a search engine at a schedule we already know needs re-reading is the
